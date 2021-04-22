@@ -23,7 +23,7 @@ F : Front, B : Back <br/>
 |O-F-004|결제 |최종 결제 금액을 표시하고 결제기능을 구현한다.| | 남승현 |
 |DB-B-001|DataBase| schema 생성과 명세사항에 맞는 table 작성 | | 변준영 |
 |DB-B-002|VO Class| 작성한 table에 부합되는 VO class 작성 | | 변준영 |
-|DAO-B-001| DAO interface| | Backend의 각 페이지에서 DB접근을 요구하는 method들을 작성.  | 임세홍 |
+|DAO-B-001| DAO interface| Backend의 각 페이지에서 DB접근을 요구하는 method들을 작성. |   | 임세홍 |
 |DAO-B-002| DAO class | Controller들에서 요구되어지는 method들을 완성한다. |          | 임세홍 |
 |M-B-001| 로그인 | 아이디, 비밀번호 확인 후 로그인 |  | 조은비 |
 |M-B-002| 회원가입 | 이름, 주소, 생년월일, 전화번호 입력 후 가입 |          | 조은비 |
