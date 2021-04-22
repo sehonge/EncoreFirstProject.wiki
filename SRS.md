@@ -3,7 +3,7 @@
 작성일 : 2021-04-21<br/>
 MP : MainPage,  PM : PizzaMenu, O : order, DB : DataBase, <br/>
 F : Front, B : Back <br/>
-|ID|화면명(클래스명)|요구사항내용|우선순위|담당자|
+|ID|화면명|요구사항내용|우선순위|담당자|
 |:---:|:---:|:---:|:---:|:---:|
 |M-F-001| 메인 | Home, 메뉴, Mypage 3개로 구성한다.| |오형석|
 |M-F-002| 메인 |[인트로] 화면을 구성한다.  -예시 : https://www.mrpizza.co.kr/ | | 오형석|
